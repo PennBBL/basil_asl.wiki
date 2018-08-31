@@ -3,7 +3,7 @@ This code is adapted from [BASIL](https://github.com/ibme-qubic/asl-docs/blob/ma
 
 The main code is  [perfusion_basil](https://github.com/a3sha2/basil_asl/blob/version2/perfusion_basil) similar to [oxford_asl ](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/oxford_asl) in FSL and BASIL . If you are planning on using this code, it requires ANTs and FSL but there is singularity container that does not require prior installation of dependencies.Codes  available to build container but requires prior installation of [Singularity](https://singularity.lbl.gov/) and [Neurodocker](https://github.com/kaczmarj/neurodocker).
 
-The code is run the same way like [oxford_asl ](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/oxford_asl) but need to do --more for more information. If you want to  do Partial Volume (PV) corrections, grey  and white matters' partial volume estimates or probability maps are required. In addition, the transformation matrix (struct2asl)  is  required to coregistered  GM and WM to asl data space. The transformation matrix is arranged as shown below for ANTs registration: 
+The code is run the same way like [oxford_asl ](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/oxford_asl) but need to do --more for more information. If you want to  do Partial Volume (PV) corrections, grey  and white matters' partial volume estimates or probability maps are required. In addition, the transformation matrix (struct2asl)  is  required to coregister  GM and WM to asl data space. The transformation matrix is arranged as shown below for ANTs registration: 
 
 `Transform: MatrixOffsetTransformBase_double_3_3
 Parameters: 1 0 0 0 1 0 0 0 1 0 0 0
