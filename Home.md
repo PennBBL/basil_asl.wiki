@@ -1,4 +1,4 @@
-Welcome to the basil_asl wiki!*Welcome to the basil_asl wiki**!\
+Welcome to the basil_asl wiki!\
 This code is adapted from [BASIL](https://github.com/ibme-qubic/asl-docs/blob/master/basil.rst) but some features were added to suit our preprocessing steps with the lab's [xcpEngine](https://github.com/PennBBL/xcpEngine). It can be use just like [BASIL](https://github.com/ibme-qubic/asl-docs/blob/master/basil.rst) but the registration is done by [ANTs](http://stnava.github.io/ANTs/). The FLIRT and FNIRT  registration methods of FSL were suppressed. 
 
 The main code is  [perfusion_basil](https://github.com/a3sha2/basil_asl/blob/version2/perfusion_basil) similar to [oxford_asl ](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/oxford_asl) in FSL and BASIL . If you are planning on using this code, it requires ANTs and FSL but there is singularity container that does not require prior installation of dependencies.Codes  available to build container but requires prior installation of [Singularity](https://singularity.lbl.gov/) and [Neurodocker](https://github.com/kaczmarj/neurodocker).
